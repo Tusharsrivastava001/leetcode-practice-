@@ -489,4 +489,8 @@
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Tusharsrivastava001/leetcode-practice-/tree/master/0020-valid-parentheses) |
+## Database
+|  |
+| ------- |
+| [0584-find-customer-referee](https://github.com/Tusharsrivastava001/leetcode-practice-/tree/master/0584-find-customer-referee) |
 <!---LeetCode Topics End-->
