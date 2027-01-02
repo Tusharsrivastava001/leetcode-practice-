@@ -1,21 +1,18 @@
 class Solution {
+    
     public String reverseWords(String s) {
-        // Remove leading & trailing spaces
-        s = s.trim();
-        
-        // Split by one or more spaces
-        String[] words = s.split("\\s+");
-        
-        // Reverse using StringBuilder
-        StringBuilder result = new StringBuilder();
-        
-        for (int i = words.length - 1; i >= 0; i--) {
-            result.append(words[i]);
-            if (i != 0) {
-                result.append(" ");
-            }
+        String[] words=s.trim().split("\\s+");
+        StringBuilder sb=new StringBuilder();
+        int i=0;
+        int j=words.length-1;
+        while(i<j){
+            String temp=words[i];
+            words[i]=words[j];
+            words[j]=temp;
+            i++;
+            j--;
         }
-        
-        return result.toString();
+        return String.join(" ",words);
+
     }
 }
